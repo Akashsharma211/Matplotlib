@@ -59,3 +59,6 @@ ax.grid(True, alpha=0.3)
 # Save the result
 plt.savefig('output/sine_wave.png', dpi=300)
 plt.show()
+
+<img width="900" height="532" alt="image" src="https://github.com/user-attachments/assets/331c8237-e13d-42bb-aa97-cc05fb49d849" />
+
